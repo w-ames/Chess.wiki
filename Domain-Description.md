@@ -3,7 +3,7 @@
 \
 <span dir="">Chess is a strategic game played between two opponents on a square board that is composed of 64 alternating smaller dark and light squares. Players are assigned a set of 16 pieces, one set black, and the other white. The 16 pieces are made up of six different types: eight pawns, two rooks, two knights, two bishops, one queen and one king. At the start of the game, the pieces are arranged as follows:</span>
 
-<a href="https://en.wikipedia.org/wiki/Chessboard"><img src="uploads/5350a3d8bc328471942d9a8aa21adbc4/game_setup.png" /></a>
+![chessboard](https://user-images.githubusercontent.com/50466709/154731218-183f8609-250d-4e17-a1bd-ee3cc068c872.png)
 
 Image source: [FIDE](https://www.fide.com/)
 
