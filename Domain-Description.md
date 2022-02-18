@@ -61,7 +61,7 @@ Algebraic notation is the method by which chess games are recording move by move
 
 The algebraic notation system of coordinates can be seen in the following image:
 
-<a href="https://en.wikipedia.org/wiki/Algebraic_notation_(chess)"><img src="uploads/061ac4cc112e105ff70ba61741faaa75/algebraic_notation.png" /></a>
+![algebraic_notation](https://user-images.githubusercontent.com/50466709/154731401-55785bbf-d6f7-497d-a87c-e31b807a8c97.png)
 
 Image source: [FIDE](<https://www.fide.com/>)
 
